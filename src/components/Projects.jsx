@@ -4,12 +4,12 @@ const data = [
   { 
     img: ImgProjeto, 
     titulo: 'Meu Portfólio', 
-    link: '#' 
+    link: 'https://github.com/fjsousa32/meu-portfolio' 
   },
   { 
     img: ImgProjeto, 
     titulo: 'Meu Portfólio React', 
-    link: '#' 
+    link: 'https://github.com/fjsousa32/meu-portfolio-react' 
   }
 ];
 
